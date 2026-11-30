@@ -284,13 +284,32 @@
       "n": 88,
       "proxy_corr": 0.221,
       "proxy_beta": 0.0793
+    },
+    {
+      "from": "2026-11-23",
+      "to": "2026-11-30",
+      "market_status": "BEAR",
+      "ic": -0.6343,
+      "top10_pct": 5.204,
+      "uni_pct": 11.89,
+      "spread_pct": -6.685,
+      "quintiles_pct": [
+        6.385,
+        10.301,
+        11.922,
+        16.219,
+        14.767
+      ],
+      "n": 92,
+      "proxy_corr": 0.1871,
+      "proxy_beta": 0.0616
     }
   ],
-  "updated_at": "2026-11-23 19:07:08",
+  "updated_at": "2026-11-30 20:04:47",
   "verdict": {
     "status": "INSUFFICIENT",
-    "weeks": 15,
-    "need": 11,
+    "weeks": 16,
+    "need": 10,
     "note": "판정 보류 — 26주 누적 전엔 경향만 본다"
   },
   "criteria": {
@@ -310,27 +329,27 @@
     "spread_winrate": 0.554
   },
   "live_gate": {
-    "weeks": 15,
+    "weeks": 16,
     "horizon_weeks": 26,
-    "need": 11,
+    "need": 10,
     "eta": "2027-02-08",
     "window_start": "2026-08-03",
     "execution": {
       "violations": []
     },
     "proxy": {
-      "last_corr": 0.221,
+      "last_corr": 0.1871,
       "floor": 0.8,
-      "breach_streak": 2,
+      "breach_streak": 3,
       "need_streak": 2,
       "measured": true,
       "stale_weeks": 0,
-      "last_corr_asof": "2026-11-23"
+      "last_corr_asof": "2026-11-30"
     },
     "midpoint": {
       "weeks": 13,
       "reached": true,
-      "spread_cum_pct": 6.428,
+      "spread_cum_pct": -0.257,
       "floor_pct": -10.0
     },
     "criteria": {
@@ -342,6 +361,6 @@
       "note": "사전 고정 2026-09-08 — 사후에 바꾸지 않는다(AUDIT.md ③ STEP E)"
     },
     "status": "STOP_PROXY",
-    "note": "대리지표 상관 2주 연속 < 0.8 — DD가드의 전제(KODEX200이 포트 위험을 대변)가 깨졌다"
+    "note": "대리지표 상관 3주 연속 < 0.8 — DD가드의 전제(KODEX200이 포트 위험을 대변)가 깨졌다"
   }
 }
