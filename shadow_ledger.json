@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 20:04:17",
+  "generated_at": "2026-12-07 20:38:57",
   "source": "universe",
   "intervals": [
     {
@@ -46,7 +46,7 @@
       "baseline+일간비상": -3.1,
       "baseline+σ재보정": -3.07,
       "baseline+해외1": -3.17,
-      "baseline+해외분리": -3.55,
+      "baseline+해외분리": -5.08,
       "benchmark": -2.35,
       "account": -3.5
     },
@@ -62,7 +62,7 @@
       "baseline+일간비상": 3.96,
       "baseline+σ재보정": 3.96,
       "baseline+해외1": 3.06,
-      "baseline+해외분리": 3.58,
+      "baseline+해외분리": 3.72,
       "benchmark": 1.53,
       "account": 3.39
     },
@@ -78,7 +78,7 @@
       "baseline+일간비상": -1.44,
       "baseline+σ재보정": -1.44,
       "baseline+해외1": -1.08,
-      "baseline+해외분리": -1.3,
+      "baseline+해외분리": -1.44,
       "benchmark": 2.98,
       "account": -1.38
     },
@@ -94,7 +94,7 @@
       "baseline+일간비상": -3.99,
       "baseline+σ재보정": -3.99,
       "baseline+해외1": -4.32,
-      "baseline+해외분리": -3.89,
+      "baseline+해외분리": -3.46,
       "benchmark": -4.88,
       "account": -1.27
     },
@@ -110,7 +110,7 @@
       "baseline+일간비상": 3.74,
       "baseline+σ재보정": 3.74,
       "baseline+해외1": 4.84,
-      "baseline+해외분리": 4.68,
+      "baseline+해외분리": 6.07,
       "benchmark": 5.97,
       "account": 1.51
     },
@@ -126,7 +126,7 @@
       "baseline+일간비상": 0.24,
       "baseline+σ재보정": 0.24,
       "baseline+해외1": 0.38,
-      "baseline+해외분리": -1.37,
+      "baseline+해외분리": -0.71,
       "benchmark": -1.97,
       "account": 0.33
     },
@@ -142,7 +142,7 @@
       "baseline+일간비상": -6.5,
       "baseline+σ재보정": -6.5,
       "baseline+해외1": -6.16,
-      "baseline+해외분리": -6.0,
+      "baseline+해외분리": -3.87,
       "benchmark": -7.21,
       "account": -3.7
     },
@@ -257,6 +257,22 @@
       "baseline+해외분리": 0.0,
       "benchmark": 10.7,
       "account": null
+    },
+    {
+      "from": "2026-11-30",
+      "to": "2026-12-07",
+      "dd_min": -0.073789,
+      "baseline(DD가드)": 0.0,
+      "concentrated(DD가드)": 0.0,
+      "voltilt(DD가드)": 0.0,
+      "baseline+콤보가드": 0.0,
+      "baseline+σ임계가드": -2.39,
+      "baseline+일간비상": 0.0,
+      "baseline+σ재보정": -2.39,
+      "baseline+해외1": 0.0,
+      "baseline+해외분리": 0.0,
+      "benchmark": 0.12,
+      "account": null
     }
   ],
   "cumulative": {
@@ -264,11 +280,11 @@
     "concentrated(DD가드)": -6.17,
     "voltilt(DD가드)": -6.56,
     "baseline+콤보가드": -7.37,
-    "baseline+σ임계가드": -0.99,
+    "baseline+σ임계가드": -3.36,
     "baseline+일간비상": -7.51,
-    "baseline+σ재보정": -2.76,
+    "baseline+σ재보정": -5.09,
     "baseline+해외1": -6.91,
-    "baseline+해외분리": -8.21
+    "baseline+해외분리": -5.36
   },
   "guard_specs": {
     "baseline(DD가드)": {
@@ -356,19 +372,19 @@
     "2026-08-03→2026-08-10": {
       "baseline(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.23682757623498718,
+        "dd": -0.23682753025617187,
         "threshold": -0.08,
         "fired": true
       },
       "concentrated(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.23682757623498718,
+        "dd": -0.23682753025617187,
         "threshold": -0.08,
         "fired": true
       },
       "voltilt(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.23682757623498718,
+        "dd": -0.23682753025617187,
         "threshold": -0.08,
         "fired": true
       },
@@ -378,14 +394,14 @@
         "fired_by": [
           {
             "rule": "DD가드",
-            "dd": -0.23682757623498718,
+            "dd": -0.23682753025617187,
             "threshold": -0.08,
             "fired": true
           },
           {
             "rule": "SMA이탈",
             "close": 98964.0859375,
-            "sma": 104624.78365885417,
+            "sma": 104624.78359375,
             "window": 120,
             "fired": true
           }
@@ -393,14 +409,14 @@
         "members": [
           {
             "rule": "DD가드",
-            "dd": -0.23682757623498718,
+            "dd": -0.23682753025617187,
             "threshold": -0.08,
             "fired": true
           },
           {
             "rule": "SMA이탈",
             "close": 98964.0859375,
-            "sma": 104624.78365885417,
+            "sma": 104624.78359375,
             "window": 120,
             "fired": true
           }
@@ -408,8 +424,8 @@
       },
       "baseline+σ임계가드": {
         "rule": "σ임계가드",
-        "dd": -0.23682757623498718,
-        "threshold": -0.22035991939725,
+        "dd": -0.23682753025617187,
+        "threshold": -0.22035989646552306,
         "vol_window": 20,
         "fired": true
       },
@@ -418,20 +434,20 @@
         "delegated_to": "DD가드",
         "base": {
           "rule": "DD가드",
-          "dd": -0.23682757623498718,
+          "dd": -0.23682753025617187,
           "threshold": -0.08,
           "fired": true
         }
       },
       "baseline+해외1": {
         "rule": "DD가드",
-        "dd": -0.23682757623498718,
+        "dd": -0.23682753025617187,
         "threshold": -0.08,
         "fired": true
       },
       "baseline+해외분리": {
         "rule": "DD가드",
-        "dd": -0.23682757623498718,
+        "dd": -0.23682753025617187,
         "threshold": -0.08,
         "fired": true
       }
@@ -439,19 +455,19 @@
     "2026-08-10→2026-08-18": {
       "baseline(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.1564989487831122,
+        "dd": -0.15649889213565737,
         "threshold": -0.08,
         "fired": true
       },
       "concentrated(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.1564989487831122,
+        "dd": -0.15649889213565737,
         "threshold": -0.08,
         "fired": true
       },
       "voltilt(DD가드)": {
         "rule": "DD가드",
-        "dd": -0.1564989487831122,
+        "dd": -0.15649889213565737,
         "threshold": -0.08,
         "fired": true
       },
@@ -461,14 +477,14 @@
         "fired_by": [
           {
             "rule": "DD가드",
-            "dd": -0.1564989487831122,
+            "dd": -0.15649889213565737,
             "threshold": -0.08,
             "fired": true
           },
           {
             "rule": "SMA이탈",
             "close": 98125.28125,
-            "sma": 105581.94778645833,
+            "sma": 105581.94765625,
             "window": 120,
             "fired": true
           }
@@ -476,14 +492,14 @@
         "members": [
           {
             "rule": "DD가드",
-            "dd": -0.1564989487831122,
+            "dd": -0.15649889213565737,
             "threshold": -0.08,
             "fired": true
           },
           {
             "rule": "SMA이탈",
             "close": 98125.28125,
-            "sma": 105581.94778645833,
+            "sma": 105581.94765625,
             "window": 120,
             "fired": true
           }
@@ -494,20 +510,20 @@
         "delegated_to": "DD가드",
         "base": {
           "rule": "DD가드",
-          "dd": -0.1564989487831122,
+          "dd": -0.15649889213565737,
           "threshold": -0.08,
           "fired": true
         }
       },
       "baseline+해외1": {
         "rule": "DD가드",
-        "dd": -0.1564989487831122,
+        "dd": -0.15649889213565737,
         "threshold": -0.08,
         "fired": true
       },
       "baseline+해외분리": {
         "rule": "DD가드",
-        "dd": -0.1564989487831122,
+        "dd": -0.15649889213565737,
         "threshold": -0.08,
         "fired": true
       }
@@ -520,7 +536,7 @@
           {
             "rule": "SMA이탈",
             "close": 105844.2890625,
-            "sma": 107111.037109375,
+            "sma": 107111.03678385417,
             "window": 120,
             "fired": true
           }
@@ -535,7 +551,7 @@
           {
             "rule": "SMA이탈",
             "close": 105844.2890625,
-            "sma": 107111.037109375,
+            "sma": 107111.03678385417,
             "window": 120,
             "fired": true
           }
@@ -550,7 +566,7 @@
           {
             "rule": "SMA이탈",
             "close": 107461.984375,
-            "sma": 108087.305859375,
+            "sma": 108087.30540364583,
             "window": 120,
             "fired": true
           }
@@ -565,7 +581,7 @@
           {
             "rule": "SMA이탈",
             "close": 107461.984375,
-            "sma": 108087.305859375,
+            "sma": 108087.30540364583,
             "window": 120,
             "fired": true
           }
@@ -580,7 +596,7 @@
           {
             "rule": "SMA이탈",
             "close": 105260.1171875,
-            "sma": 110135.0474609375,
+            "sma": 110135.04700520834,
             "window": 120,
             "fired": true
           }
@@ -595,7 +611,7 @@
           {
             "rule": "SMA이탈",
             "close": 105260.1171875,
-            "sma": 110135.0474609375,
+            "sma": 110135.04700520834,
             "window": 120,
             "fired": true
           }
@@ -610,7 +626,7 @@
           {
             "rule": "SMA이탈",
             "close": 109344.3046875,
-            "sma": 112036.2857421875,
+            "sma": 112036.28541666667,
             "window": 120,
             "fired": true
           }
@@ -625,7 +641,7 @@
           {
             "rule": "SMA이탈",
             "close": 109344.3046875,
-            "sma": 112036.2857421875,
+            "sma": 112036.28541666667,
             "window": 120,
             "fired": true
           }
@@ -664,7 +680,7 @@
           {
             "rule": "SMA이탈",
             "close": 101460.53125,
-            "sma": 113683.63932291667,
+            "sma": 113683.6390625,
             "window": 120,
             "fired": true
           }
@@ -679,7 +695,7 @@
           {
             "rule": "SMA이탈",
             "close": 101460.53125,
-            "sma": 113683.63932291667,
+            "sma": 113683.6390625,
             "window": 120,
             "fired": true
           }
@@ -754,7 +770,7 @@
           {
             "rule": "SMA이탈",
             "close": 89802.1328125,
-            "sma": 113620.55182291666,
+            "sma": 113620.55143229167,
             "window": 120,
             "fired": true
           }
@@ -769,7 +785,7 @@
           {
             "rule": "SMA이탈",
             "close": 89802.1328125,
-            "sma": 113620.55182291666,
+            "sma": 113620.55143229167,
             "window": 120,
             "fired": true
           }
@@ -844,7 +860,7 @@
           {
             "rule": "SMA이탈",
             "close": 85872.7265625,
-            "sma": 113191.42740885417,
+            "sma": 113191.42721354167,
             "window": 120,
             "fired": true
           }
@@ -859,7 +875,7 @@
           {
             "rule": "SMA이탈",
             "close": 85872.7265625,
-            "sma": 113191.42740885417,
+            "sma": 113191.42721354167,
             "window": 120,
             "fired": true
           }
@@ -934,7 +950,7 @@
           {
             "rule": "SMA이탈",
             "close": 92945.0,
-            "sma": 112729.1994140625,
+            "sma": 112729.19915364584,
             "window": 120,
             "fired": true
           }
@@ -949,7 +965,7 @@
           {
             "rule": "SMA이탈",
             "close": 92945.0,
-            "sma": 112729.1994140625,
+            "sma": 112729.19915364584,
             "window": 120,
             "fired": true
           }
@@ -1024,7 +1040,7 @@
           {
             "rule": "SMA이탈",
             "close": 78490.0,
-            "sma": 111297.65286458333,
+            "sma": 111297.6525390625,
             "window": 120,
             "fired": true
           }
@@ -1039,7 +1055,7 @@
           {
             "rule": "SMA이탈",
             "close": 78490.0,
-            "sma": 111297.65286458333,
+            "sma": 111297.6525390625,
             "window": 120,
             "fired": true
           }
@@ -1107,7 +1123,7 @@
           {
             "rule": "SMA이탈",
             "close": 79900.0,
-            "sma": 109866.641796875,
+            "sma": 109866.64134114583,
             "window": 120,
             "fired": true
           }
@@ -1122,7 +1138,7 @@
           {
             "rule": "SMA이탈",
             "close": 79900.0,
-            "sma": 109866.641796875,
+            "sma": 109866.64134114583,
             "window": 120,
             "fired": true
           }
@@ -1190,7 +1206,7 @@
           {
             "rule": "SMA이탈",
             "close": 73770.0,
-            "sma": 107835.21341145833,
+            "sma": 107835.21295572916,
             "window": 120,
             "fired": true
           }
@@ -1205,7 +1221,7 @@
           {
             "rule": "SMA이탈",
             "close": 73770.0,
-            "sma": 107835.21341145833,
+            "sma": 107835.21295572916,
             "window": 120,
             "fired": true
           }
@@ -1247,9 +1263,85 @@
         "threshold": -0.08,
         "fired": true
       }
+    },
+    "2026-11-30→2026-12-07": {
+      "baseline(DD가드)": {
+        "rule": "DD가드",
+        "dd": -0.08972858496349556,
+        "threshold": -0.08,
+        "fired": true
+      },
+      "concentrated(DD가드)": {
+        "rule": "DD가드",
+        "dd": -0.08972858496349556,
+        "threshold": -0.08,
+        "fired": true
+      },
+      "voltilt(DD가드)": {
+        "rule": "DD가드",
+        "dd": -0.08972858496349556,
+        "threshold": -0.08,
+        "fired": true
+      },
+      "baseline+콤보가드": {
+        "rule": "콤보가드",
+        "op": "ANY_OF",
+        "fired_by": [
+          {
+            "rule": "DD가드",
+            "dd": -0.08972858496349556,
+            "threshold": -0.08,
+            "fired": true
+          },
+          {
+            "rule": "SMA이탈",
+            "close": 81665.0,
+            "sma": 105321.87760416667,
+            "window": 120,
+            "fired": true
+          }
+        ],
+        "members": [
+          {
+            "rule": "DD가드",
+            "dd": -0.08972858496349556,
+            "threshold": -0.08,
+            "fired": true
+          },
+          {
+            "rule": "SMA이탈",
+            "close": 81665.0,
+            "sma": 105321.87760416667,
+            "window": 120,
+            "fired": true
+          }
+        ]
+      },
+      "baseline+일간비상": {
+        "rule": "일간비상차단기",
+        "delegated_to": "DD가드",
+        "base": {
+          "rule": "DD가드",
+          "dd": -0.08972858496349556,
+          "threshold": -0.08,
+          "fired": true
+        }
+      },
+      "baseline+해외1": {
+        "rule": "DD가드",
+        "dd": -0.08972858496349556,
+        "threshold": -0.08,
+        "fired": true
+      },
+      "baseline+해외분리": {
+        "rule": "DD가드",
+        "dd": -0.08972858496349556,
+        "threshold": -0.08,
+        "fired": true
+      }
     }
   },
-  "benchmark_pct": -17.48,
+  "benchmark_pct": -17.38,
   "account_pct": -8.38,
   "account_intervals": 10,
   "note": "폴백(top_10) 구간은 백테스트 부트스트랩. 진짜 전진 OOS는 universe 스냅샷 누적(2026-08-03~)부터."
